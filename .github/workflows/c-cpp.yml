@@ -22,3 +22,4 @@ jobs:
 
     - name: Build project
       run: cmake --build build
+
